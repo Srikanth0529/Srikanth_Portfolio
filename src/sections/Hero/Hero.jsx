@@ -77,8 +77,8 @@ export default function Hero() {
             >
 
            <a
-              href="/Srikanth_Samanthapudi_Resume.pdf"
-              download="Srikanth_Samanthapudi_Resume.pdf"
+              href="/Srikanth_Resume.pdf"
+              download="Srikanth_Resume.pdf"
               className="btn-secondary"
             >
               Download Resume
