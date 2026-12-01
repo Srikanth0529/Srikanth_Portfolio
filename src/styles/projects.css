@@ -60,6 +60,15 @@
     background:var(--gradient);
 }
 
+.point-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  line-height: 1.55;
+  color: #cbd5e1; /* Makes the bullet text clearly visible on the dark card */
+  font-size: 0.95rem;
+}
+
 .projects-header .section-subtitle{
 
     text-align:left;
